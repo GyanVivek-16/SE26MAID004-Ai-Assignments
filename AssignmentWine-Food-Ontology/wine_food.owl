@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:wf="https://example.org/wine-food#"
+>
+  <rdf:Description rdf:about="https://example.org/wine-food#Fruit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Fruit</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Food"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#WhiteWine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>WhiteWine</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Wine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#PinotNoir">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/wine-food#RedWine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Bread">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Bread</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Food"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#RedWine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>RedWine</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Wine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Focaccia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/wine-food#LeavenedBread"/>
+    <wf:pairsWellWith rdf:resource="https://example.org/wine-food#CabernetSauvignon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Baguette">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/wine-food#LeavenedBread"/>
+    <wf:pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#CabernetSauvignon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/wine-food#RedWine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Naan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/wine-food#Flatbread"/>
+    <wf:pairsWellWith rdf:resource="https://example.org/wine-food#PinotNoir"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Food">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Food</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Pita">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/wine-food#Flatbread"/>
+    <wf:pairsWellWith rdf:resource="https://example.org/wine-food#Chardonnay"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Flatbread">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Flatbread</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Sourdough">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/wine-food#LeavenedBread"/>
+    <wf:pairsWellWith rdf:resource="https://example.org/wine-food#CabernetSauvignon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#pairsWellWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/wine-food#Bread"/>
+    <rdfs:range rdf:resource="https://example.org/wine-food#Wine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Wine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Wine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#LeavenedBread">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>LeavenedBread</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Bread"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Chardonnay">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/wine-food#WhiteWine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Cheese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Cheese</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/wine-food#Food"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/wine-food#Ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>
